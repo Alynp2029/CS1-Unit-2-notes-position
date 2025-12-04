@@ -1,6 +1,36 @@
 img{
     width: 170px;
+    height: 200px;
 }
 body{
     height: 1000px;
+}
+/* ABSOLUTE positioning is like setting x,y cordnates.
+the element is pulled out of the pages normal flow which is static
+then we set the distance from two sides of the page
+*/
+
+#absolute{
+    position: absolute;
+    top: 10000px;
+    left: 170px;
+}
+/* FIXED positioning keeps the element in the same place even when you scroll down
+*/
+
+
+#fixed{
+    position:fixed;
+    bottom: 0px;
+    right: 0px;
+
+}
+
+/* STICKY positioning is like fixed but it only "stick" once you scroll past it
+*/
+
+#sticky{
+    position: sticky;
+    top:20px;
+    left: 30px;
 }
