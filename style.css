@@ -12,8 +12,9 @@ then we set the distance from two sides of the page
 
 #absolute{
     position: absolute;
-    top: 10000px;
-    left: 170px;
+    top: 1000px;
+    left: 500px;
+    z-index: 10;
 }
 /* FIXED positioning keeps the element in the same place even when you scroll down
 */
@@ -34,3 +35,19 @@ then we set the distance from two sides of the page
     top:20px;
     left: 30px;
 }
+
+#box{
+    background: pink;
+    display: inline-block;
+}
+
+/* RELATIVE positioning lets you nugde an element from its normal position on the page
+it moves it RELATIVE to its static which that is reprsented with the pink box on the page
+*/
+
+#relative{
+    position: relative;
+    top:10px;
+    left: 50px;
+}
+
